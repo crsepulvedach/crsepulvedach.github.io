@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cristian Sepúlveda | Portafolio DevOps y Agilidad</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .hero {
+      background-color: #f0f8ff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .section {
+      padding: 60px 20px;
+    }
+    .card-service {
+      min-height: 250px;
+    }
+    footer {
+      background-color: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .tag {
+      display: inline-block;
+      background-color: #e9ecef;
+      border-radius: 20px;
+      padding: 5px 15px;
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Cristian Sepúlveda</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Scrum Master | Product Owner | Agile Coach | DevOps Enthusiast</h1>
+    <p>Impulsando equipos y organizaciones a través de la agilidad y la automatización</p>
+    <a href="#proyectos" class="btn btn-primary mt-3">Ver Proyectos</a>
+  </section>
+
+  <!-- Sobre mí -->
+  <section class="section" id="sobre-mi">
+    <div class="container">
+      <h2>Sobre mí</h2>
+      <p>
+        Soy un profesional con experiencia en agilidad organizacional y conocimientos técnicos adquiridos en un bootcamp intensivo de DevOps. Me dedico a facilitar el cambio cultural y técnico en equipos para que entreguen valor de forma continua, sostenible y con foco humano.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section bg-light" id="skills">
+    <div class="container">
+      <h2>Skills Técnicos y Herramientas</h2>
+      <div class="row">
+        <div class="col-md-6">
+          <h4>🔧 DevOps & Automatización</h4>
+          <div class="tag">GitHub Actions</div>
+          <div class="tag">Docker</div>
+          <div class="tag">Kubernetes</div>
+          <div class="tag">Terraform</div>
+          <div class="tag">CI/CD</div>
+          <div class="tag">Graylog</div>
+          <div class="tag">Bash</div>
+        </div>
+        <div class="col-md-6">
+          <h4>🚀 Agile & Facilitación</h4>
+          <div class="tag">Scrum</div>
+          <div class="tag">Kanban</div>
+          <div class="tag">OKRs</div>
+          <div class="tag">Team Canvas</div>
+          <div class="tag">Jira</div>
+          <div class="tag">Miro</div>
+          <div class="tag">Confluence</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proyectos -->
+  <section class="section" id="proyectos">
+    <div class="container">
+      <h2>Proyectos Destacados</h2>
+      <p>Casos de éxito y prácticas DevOps aplicadas durante el bootcamp y en entornos reales.</p>
+      <div class="row">
+        <div class="col-md-6 mb-4">
+          <div class="card p-3">
+            <h5>⚙️ CI/CD con GitHub Actions</h5>
+            <p>Implementación de pipelines automatizados para testeo y despliegue en ambientes controlados.</p>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4">
+          <div class="card p-3">
+            <h5>🌐 Infraestructura como Código con Terraform</h5>
+            <p>Creación de recursos en la nube (AWS y Azure) versionados desde repositorios Git.</p>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4">
+          <div class="card p-3">
+            <h5>🐳 Despliegue de microservicios con Docker y Kubernetes</h5>
+            <p>Entornos simulados con múltiples servicios orquestados y monitoreados.</p>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4">
+          <div class="card p-3">
+            <h5>📊 Implementación de dashboards con Graylog y Grafana</h5>
+            <p>Visualización de logs y métricas para equipos de desarrollo y soporte.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section class="section" id="contacto">
+    <div class="container">
+      <h2>Contacto</h2>
+      <form>
+        <div class="mb-3">
+          <label for="nombre" class="form-label">Nombre</label>
+          <input type="text" class="form-control" id="nombre" required>
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Correo electrónico</label>
+          <input type="email" class="form-control" id="email" required>
+        </div>
+        <div class="mb-3">
+          <label for="mensaje" class="form-label">Mensaje</label>
+          <textarea class="form-control" id="mensaje" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Cristian Sepúlveda - Portafolio DevOps & Agilidad</p>
+  </footer>
+</body>
+</html>
