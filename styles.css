@@ -421,3 +421,28 @@ footer {
     padding-top: 3rem;
   }
 }
+
+header nav a.is-active {
+  color: var(--accent-dark);
+  font-weight: 600;
+}
+
+.form-status {
+  margin-top: 0.9rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius-md);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.form-status--success {
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  border: 1px solid #99f6e4;
+}
+
+.form-status--error {
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
